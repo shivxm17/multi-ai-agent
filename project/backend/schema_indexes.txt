@@ -1,0 +1,27 @@
+[users] ix_users_id
+CREATE INDEX ix_users_id ON users (id)
+----------------------------------------
+[users] ix_users_name
+CREATE INDEX ix_users_name ON users (name)
+----------------------------------------
+[users] ix_users_email
+CREATE UNIQUE INDEX ix_users_email ON users (email)
+----------------------------------------
+[tasks] ix_tasks_title
+CREATE INDEX ix_tasks_title ON tasks (title)
+----------------------------------------
+[tasks] ix_tasks_id
+CREATE INDEX ix_tasks_id ON tasks (id)
+----------------------------------------
+[events] ix_events_title
+CREATE INDEX ix_events_title ON events (title)
+----------------------------------------
+[events] ix_events_id
+CREATE INDEX ix_events_id ON events (id)
+----------------------------------------
+[notes] ix_notes_title
+CREATE INDEX ix_notes_title ON notes (title)
+----------------------------------------
+[notes] ix_notes_id
+CREATE INDEX ix_notes_id ON notes (id)
+----------------------------------------

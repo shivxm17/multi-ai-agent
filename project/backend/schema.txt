@@ -1,0 +1,40 @@
+[users]
+CREATE TABLE users (
+	id INTEGER NOT NULL, 
+	name VARCHAR NOT NULL, 
+	email VARCHAR NOT NULL, password_hash TEXT, google_id TEXT, created_at DATETIME, 
+	PRIMARY KEY (id)
+)
+----------------------------------------
+[tasks]
+CREATE TABLE tasks (
+	id INTEGER NOT NULL, 
+	title VARCHAR NOT NULL, 
+	description TEXT, 
+	priority VARCHAR(6), 
+	status VARCHAR(11), 
+	deadline DATETIME, 
+	created_at DATETIME, user_id INTEGER DEFAULT 1 NOT NULL REFERENCES users(id), 
+	PRIMARY KEY (id)
+)
+----------------------------------------
+[events]
+CREATE TABLE events (
+	id INTEGER NOT NULL, 
+	title VARCHAR NOT NULL, 
+	date DATE NOT NULL, 
+	time TIME NOT NULL, 
+	reminder VARCHAR, user_id INTEGER DEFAULT 1 NOT NULL REFERENCES users(id), 
+	PRIMARY KEY (id)
+)
+----------------------------------------
+[notes]
+CREATE TABLE notes (
+	id INTEGER NOT NULL, 
+	title VARCHAR NOT NULL, 
+	content TEXT NOT NULL, 
+	tags VARCHAR, 
+	created_at DATETIME, user_id INTEGER DEFAULT 1 NOT NULL REFERENCES users(id), 
+	PRIMARY KEY (id)
+)
+----------------------------------------

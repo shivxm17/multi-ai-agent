@@ -1,0 +1,7 @@
+
+Registering and getting token...
+Reg STATUS: 200 {'access_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI3IiwiZW1haWwiOiJ0ZXN0cHl0aG9uMkBleGFtcGxlLmNvbSIsIm5hbWUiOiJUZXN0IFB5dGhvbjIiLCJleHAiOjE3NzYxOTYzNDZ9.TW6G9pC8Di2WmjvA7-2jgmFT6S6HTdYJ3fllgvl1Ep4', 'token_type': 'bearer', 'user': {'id': 7, 'name': 'Test Python2', 'email': 'testpython2@example.com'}}
+
+Adding Task...
+STATUS: 200
+RESPONSE: {"id":16,"title":"Clean the house","status":"TODO","priority":"MEDIUM"}
